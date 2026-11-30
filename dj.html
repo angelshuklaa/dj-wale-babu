@@ -1,0 +1,451 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B5D3B">
+  <title>DJ Wale बाबू | Sound Rental Studio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Modak&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dj.css">
+</head>
+
+<body>
+  <!-- PAGE 1: SPLASH -->
+  <section id="splashScreen" class="screen splash-screen">
+    <header class="splash-nav">
+      <a href="#" class="nav-brand" aria-label="DJ Wale Babu home">DJ Wale बाबू</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#howItWorks">How it works</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="navEnter" class="nav-enter" type="button">Enter Studio ↗</button>
+    </header>
+
+    <main class="splash-content">
+      <p class="eyebrow splash-eyebrow">YOUR EVENT. YOUR SOUND. YOUR CELEBRATION.</p>
+      <h1 class="brand-title">
+        <span>DJ Wale</span>
+        <span class="brand-hindi">बाबू</span>
+      </h1>
+      <p class="splash-tagline">
+        Bringing people together, one beat at a time.
+      </p>
+      <p class="splash-description">
+        Sound equipment rentals for community events, house parties,
+        college fests and local gatherings.
+      </p>
+
+      <div class="splash-actions">
+        <button id="enterApp" class="btn btn-pink btn-large" type="button">
+          Enter Studio / Continue <span>→</span>
+        </button>
+        <button id="splashDemo" class="btn btn-outline-light btn-large" type="button">
+          Quick Demo Access
+        </button>
+      </div>
+
+      <div class="splash-note">
+        <span class="note-dot"></span>
+        Made for celebrations big and small
+      </div>
+    </main>
+
+    <footer class="splash-footer">
+      <span>DJ WALE बाबू</span>
+      <span>COMMUNITY SOUND RENTALS · INDIA</span>
+    </footer>
+  </section>
+
+  <!-- PAGE 2: AUTHENTICATION -->
+  <section id="authScreen" class="screen auth-screen hidden">
+    <header class="simple-header">
+      <button id="backToSplash" class="text-button" type="button">← Back home</button>
+      <a href="#" class="nav-brand" id="authBrand">DJ Wale बाबू</a>
+      <span class="header-caption">YOUR SOUND STUDIO</span>
+    </header>
+
+    <main class="auth-layout">
+      <section class="auth-art">
+        <img src="djaunty.jpeg" alt="Illustration of a woman DJ playing music">
+        <div class="auth-art-overlay">
+          <span class="art-kicker">THE PARTY STARTS HERE</span>
+          <h2>Bring your<br>celebration to life.</h2>
+          <p>Everything you need to make your event sound unforgettable.</p>
+        </div>
+      </section>
+
+      <section class="auth-panel">
+        <div class="auth-heading">
+          <span class="eyebrow">WELCOME TO THE STUDIO</span>
+          <h1>Let's get the<br><span>party started.</span></h1>
+          <p>Sign in or create an account to manage your rentals.</p>
+        </div>
+
+        <div class="auth-tabs" role="tablist" aria-label="Authentication">
+          <button class="auth-tab active" data-auth-tab="login" type="button">Login</button>
+          <button class="auth-tab" data-auth-tab="signup" type="button">Sign up</button>
+        </div>
+
+        <form id="authForm" novalidate>
+          <div id="nameField" class="form-group hidden">
+            <label for="authName">Your name</label>
+            <input id="authName" type="text" placeholder="Enter your full name" autocomplete="name">
+          </div>
+
+          <div class="form-group">
+            <label for="authEmail">Email or phone</label>
+            <input id="authEmail" type="text" placeholder="you@example.com or phone number" autocomplete="username" required>
+          </div>
+
+          <div class="form-group">
+            <label for="authPassword">Password</label>
+            <input id="authPassword" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+          </div>
+
+          <div id="roleField" class="form-group hidden">
+            <label for="userType">Your role</label>
+            <select id="userType">
+              <option>Event Organizer</option>
+              <option>DJ</option>
+              <option>Coordinator</option>
+            </select>
+          </div>
+
+          <p id="authError" class="error-message" role="alert"></p>
+
+          <button id="authSubmit" class="btn btn-green btn-full" type="submit">
+            Login to Studio →
+          </button>
+        </form>
+
+        <div class="auth-divider"><span>OR</span></div>
+
+        <button id="guestLogin" class="btn btn-demo btn-full" type="button">
+          ✦ Demo Guest Access
+        </button>
+
+        <p class="auth-terms">
+          Demo experience · No payment or real booking is processed.
+        </p>
+      </section>
+    </main>
+  </section>
+
+  <!-- PAGE 3: WORKSPACE -->
+  <section id="appScreen" class="screen workspace-screen hidden">
+    <header class="workspace-header">
+      <a href="#" class="workspace-brand">
+        <span class="brand-mark">DJ</span>
+        <span>DJ Wale <b>बाबू</b></span>
+      </a>
+
+      <nav class="workspace-nav">
+        <a href="#catalogSection">Catalog</a>
+        <a href="#calculatorSection">Calculator</a>
+        <a href="#bookingSection">Booking</a>
+        <a href="#returnSection">Returns</a>
+      </nav>
+
+      <div class="header-user">
+        <span id="userGreeting">Welcome!</span>
+        <button id="logoutBtn" class="logout-button" type="button">Logout ↗</button>
+      </div>
+    </header>
+
+    <main class="workspace-main">
+      <!-- WORKSPACE HERO -->
+      <section class="workspace-hero">
+        <div class="hero-copy">
+          <span class="eyebrow">THE SOUND RENTAL STUDIO</span>
+          <h1>Make some<br><span>good noise.</span></h1>
+          <p>Find your sound, plan your event and get every detail sorted in one place.</p>
+          <a class="hero-link" href="#catalogSection">Explore equipment ↓</a>
+        </div>
+        <div class="hero-image">
+          <img src="headphone.jpeg" alt="Decorative floral headphones illustration">
+          <span class="hero-image-label">SOUND THAT BRINGS US TOGETHER</span>
+        </div>
+        <div class="hero-stamp">LET'S<br>CELEBRATE!</div>
+      </section>
+
+      <!-- CATALOG -->
+      <section id="catalogSection" class="content-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">PICK YOUR PARTY ESSENTIALS</span>
+            <h2>Sound equipment <span>catalogue.</span></h2>
+            <p>Choose your equipment and adjust quantities to build your rental package.</p>
+          </div>
+          <div class="catalog-count">
+            <strong id="catalogCount">15</strong>
+            <span>equipment options</span>
+          </div>
+        </div>
+
+        <div class="catalog-tools">
+          <div id="categoryTabs" class="category-tabs">
+            <button class="category-tab active" data-category="All" type="button">All equipment</button>
+            <button class="category-tab" data-category="PA Speaker Sets" type="button">PA Speakers</button>
+            <button class="category-tab" data-category="Wireless Cordless Mics" type="button">Wireless Mics</button>
+            <button class="category-tab" data-category="DJ Audio Mixers" type="button">DJ Mixers</button>
+            <button class="category-tab" data-category="Stage Spotlights" type="button">Spotlights</button>
+            <button class="category-tab" data-category="Cables" type="button">Cables</button>
+          </div>
+
+          <label class="search-box">
+            <span>⌕</span>
+            <input id="equipmentSearch" type="search" placeholder="Search equipment...">
+          </label>
+        </div>
+
+        <div id="equipmentGrid" class="equipment-grid"></div>
+        <div id="emptyResults" class="empty-state hidden">
+          No equipment found. Try another search or category.
+        </div>
+      </section>
+
+      <!-- CALCULATOR -->
+      <section id="calculatorSection" class="content-section calculator-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">PLAN YOUR RENTAL</span>
+            <h2>The rental <span>calculator.</span></h2>
+            <p>See your rental charges and refundable deposit separately.</p>
+          </div>
+        </div>
+
+        <div class="calculator-layout">
+          <div class="calculator-options">
+            <div class="subsection-title">
+              <h3>01. Choose event duration</h3>
+              <span class="step-number">01 / 03</span>
+            </div>
+
+            <div class="duration-options">
+              <label class="duration-card selected">
+                <input type="radio" name="duration" value="1" checked>
+                <span class="duration-check">✓</span>
+                <span class="duration-title">1-Day Event</span>
+                <span class="duration-subtitle">Standard daily rental</span>
+              </label>
+
+              <label class="duration-card festival-card">
+                <input type="radio" name="duration" value="3">
+                <span class="festival-badge">SAVE 16.7%</span>
+                <span class="duration-check">✓</span>
+                <span class="duration-title">3-Day Weekend Festival</span>
+                <span class="duration-subtitle">Pay for 2.5 days, enjoy 3</span>
+              </label>
+            </div>
+
+            <div class="subsection-title technician-title">
+              <h3>02. Sound technician</h3>
+              <span class="step-number">OPTIONAL</span>
+            </div>
+
+            <label class="technician-option">
+              <span>
+                <strong>Professional technician assistance</strong>
+                <small>Setup support and event sound assistance</small>
+                <b>₹1,500 / event</b>
+              </span>
+              <input id="technicianToggle" type="checkbox">
+              <span class="toggle-ui"></span>
+            </label>
+
+            <p class="calculator-hint">Add equipment from the catalogue above to see your live estimate.</p>
+          </div>
+
+          <aside class="price-summary">
+            <div class="summary-top">
+              <span>YOUR ESTIMATED BILL</span>
+              <span class="summary-icon">₹</span>
+            </div>
+
+            <div class="summary-line">
+              <span>Daily rental subtotal</span>
+              <strong id="dailySubtotal">₹0</strong>
+            </div>
+            <div class="summary-line">
+              <span>Selected package rental</span>
+              <strong id="packageSubtotal">₹0</strong>
+            </div>
+            <div class="summary-line savings-line">
+              <span>Festival package savings</span>
+              <strong id="festivalSavings">₹0</strong>
+            </div>
+            <div class="summary-line">
+              <span>Technician assistance</span>
+              <strong id="technicianFee">₹0</strong>
+            </div>
+
+            <div class="deposit-separator">
+              <div class="deposit-heading">
+                <span>REFUNDABLE SECURITY DEPOSIT</span>
+                <span class="deposit-icon">↩</span>
+              </div>
+              <strong id="securityDeposit">₹0</strong>
+              <small>Collected separately and subject to return inspection.</small>
+            </div>
+
+            <div class="grand-total">
+              <span>GRAND TOTAL PAYABLE</span>
+              <strong id="grandTotal">₹0</strong>
+              <small>Rental + technician + refundable deposit</small>
+            </div>
+
+            <a class="summary-cta" href="#bookingSection">Continue to booking →</a>
+          </aside>
+        </div>
+      </section>
+
+      <!-- BOOKING -->
+      <section id="bookingSection" class="content-section booking-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">MAKE IT OFFICIAL</span>
+            <h2>Book your <span>equipment.</span></h2>
+            <p>Share your event details to create a demo booking confirmation.</p>
+          </div>
+        </div>
+
+        <div class="booking-layout">
+          <form id="bookingForm" class="booking-form" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="organizerName">Organizer name *</label>
+                <input id="organizerName" type="text" placeholder="Your full name" required>
+                <small id="nameError" class="error-message"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="organizerContact">Contact number *</label>
+                <input id="organizerContact" type="tel" placeholder="10-digit mobile number" required>
+                <small id="contactError" class="error-message"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="eventDate">Event date *</label>
+                <input id="eventDate" type="date" required>
+                <small id="dateError" class="error-message"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="eventType">Event type</label>
+                <select id="eventType">
+                  <option>Community celebration</option>
+                  <option>House party</option>
+                  <option>College fest</option>
+                  <option>Wedding / family function</option>
+                  <option>Corporate event</option>
+                  <option>Other gathering</option>
+                </select>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="venueLocation">Venue location *</label>
+                <input id="venueLocation" type="text" placeholder="Enter venue name and address" required>
+                <small id="venueError" class="error-message"></small>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="eventNotes">Additional event notes</label>
+                <textarea id="eventNotes" rows="3" placeholder="Tell us about your event or equipment requirements..."></textarea>
+              </div>
+            </div>
+
+            <label class="booking-technician">
+              <input id="bookingTechnician" type="checkbox">
+              <span>
+                <strong>Add sound technician assistance</strong>
+                <small>₹1,500 / event</small>
+              </span>
+            </label>
+
+            <p id="bookingError" class="error-message" role="alert"></p>
+
+            <button class="btn btn-green btn-full" type="submit">
+              Confirm Demo Booking →
+            </button>
+          </form>
+
+          <aside class="booking-aside">
+            <span class="eyebrow">BEFORE YOU CONFIRM</span>
+            <h3>Your event,<br>your sound.</h3>
+            <p>Your estimate includes the selected rental package, optional technician fee and refundable security deposit.</p>
+            <div class="aside-total">
+              <span>Current estimated total</span>
+              <strong id="asideTotal">₹0</strong>
+            </div>
+            <div class="aside-cart">
+              <span id="cartCount">0 items</span>
+              <span>in your equipment list</span>
+            </div>
+            <div class="aside-note">✦ This is a demo booking. No payment will be collected.</div>
+          </aside>
+        </div>
+
+        <div id="confirmationPanel" class="confirmation-panel hidden" aria-live="polite"></div>
+      </section>
+
+      <!-- RETURN CHECKLIST -->
+      <section id="returnSection" class="content-section return-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">AFTER THE CELEBRATION</span>
+            <h2>Equipment <span>return desk.</span></h2>
+            <p>Inspect every booked unit and review its condition before deposit processing.</p>
+          </div>
+          <button id="generateChecklist" class="btn btn-outline-green" type="button">
+            Generate checklist ↻
+          </button>
+        </div>
+
+        <div class="return-card">
+          <div class="return-card-header">
+            <div>
+              <span class="eyebrow">RETURN INSPECTION</span>
+              <h3 id="returnBookingInfo">Your equipment checklist</h3>
+            </div>
+            <span id="inspectionCount" class="inspection-count">0 / 0 checked</span>
+          </div>
+
+          <div class="progress-track">
+            <div id="inspectionProgress" class="progress-fill"></div>
+          </div>
+
+          <div id="checklistItems" class="checklist-items">
+            <div class="empty-checklist">
+              Add equipment to your cart or create a booking to generate a checklist.
+            </div>
+          </div>
+
+          <div class="refund-preview">
+            <div>
+              <span>DEPOSIT REFUND PREVIEW</span>
+              <small>Final refund depends on the completed inspection.</small>
+            </div>
+            <strong id="refundStatus" class="refund-status">Pending inspection</strong>
+          </div>
+
+          <button id="printChecklist" class="btn btn-green print-button" type="button">
+            Print / Export Checklist ↗
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="workspace-footer">
+      <span>DJ Wale बाबू</span>
+      <span>GOOD SOUND. GOOD PEOPLE. GREAT MEMORIES.</span>
+    </footer>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
